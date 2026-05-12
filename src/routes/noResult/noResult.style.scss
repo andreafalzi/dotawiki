@@ -1,5 +1,12 @@
+.no_result_link {
+  text-decoration: none;
+  color: #f2f2f2;
+  width: fit-content;
+}
+
 .no_result_container {
-  display: grid;
+  display: flex;
+  flex-direction: column;
   place-content: center;
   align-items: center;
   gap: 2rem;

@@ -1,12 +1,12 @@
 import { Link } from 'react-router-dom';
+import heroesBG from '/assets/heroes.jpg';
+import abilitiesBG from '/assets/abilities.jpg';
+import itemsBG from '/assets/items.jpg';
+import buildsBG from '/assets/builds.jpg';
 
 import './home.style.scss';
 
 export const Home = () => {
-  const heroesBG = '/assets/heroes.jpg';
-  const abilitiesBG = '/assets/abilities.jpg';
-  const itemsBG = '/assets/items.jpg';
-  const buildsBG = '/assets/builds.jpg';
 
   const handleLink = () => {
     goToTop();
@@ -46,32 +46,6 @@ export const Home = () => {
           <p className='container'>Builds</p>
         </Link>
       </div>
-      {/* <div className='home_link_container'>
-        <Link className='home_link' to='heroes'>
-          <p>Heroes</p>
-          <p>
-            <em>Learn about your favorite Hero</em>
-          </p>
-        </Link>
-        <Link className='home_link' to='abilities'>
-          <p>Abilities</p>
-          <p>
-            <em>Check your opponents abilities</em>
-          </p>
-        </Link>
-        <Link className='home_link' to='items'>
-          <p>Items</p>
-          <p>
-            <em>Items are powerfull tools</em>
-          </p>
-        </Link>
-        <Link className='home_link' to='builds'>
-          <p>Builds</p>
-          <p>
-            <em>Build up your Hero</em>
-          </p>
-        </Link>
-      </div> */}
     </div>
   );
 };

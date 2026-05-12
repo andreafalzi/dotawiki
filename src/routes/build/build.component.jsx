@@ -11,7 +11,11 @@ export const Build = () => {
 
   const singleBuild = builds.find((build) => build.id === params.id);
 
-  return singleBuild ? (
+  if(!singleBuild) {
+    return (<NoResult />);
+  }
+
+  return  (
     <div className='container'>
       <h1>{singleBuild.name}</h1>
       <Link to='/builds'>
@@ -70,7 +74,5 @@ export const Build = () => {
         </div>
       </div>
     </div>
-  ) : (
-    <NoResult />
   );
 };

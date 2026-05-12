@@ -1,6 +1,5 @@
 import './noResult.style.scss';
 
-import React from 'react';
 import { Link } from 'react-router-dom';
 import { Button } from '../../component/button/button.component';
 
@@ -15,7 +14,7 @@ const NoResult = () => {
   return (
     <div style={divStyle} className='no_result_container'>
       <h1>Ooopsss... you have landend on a wrong path!</h1>
-      <Link to={'/'}>
+      <Link to='/' className='no_result_link'>
         <Button>Take me back Home</Button>
       </Link>
     </div>

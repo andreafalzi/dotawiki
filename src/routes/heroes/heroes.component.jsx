@@ -73,9 +73,7 @@ export const Heroes = ({ url }) => {
     };
 
     var filteredList = filterSelectedAttribute(heroesState);
-    // filteredList = filterSelectedRole(filteredList);
-    // filteredList = filterBySearch(filteredList);
-    // setFilteredList(filteredList);
+
     setAnimateCard([{ y: 100, opacity: 0 }]);
 
     setTimeout(() => {

@@ -2,7 +2,6 @@ import { Link } from 'react-router-dom';
 import { MdClose, MdMenu } from 'react-icons/md';
 import './navigation.style.scss';
 import { useEffect, useState } from 'react';
-// import { useEffect } from 'react';
 
 export const Navigation = () => {
   const [isOpen, setIsOpen] = useState(false);

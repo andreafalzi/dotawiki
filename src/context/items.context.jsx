@@ -10,7 +10,7 @@ export const ItemsProvider = (props) => {
     const itemsArray = [];
     Object.entries(itemsHeroes)
       .sort((a, b) => a[0].localeCompare(b[0]))
-      .forEach(([key, value]) => {
+      .forEach(([, value]) => {
         const { dname } = value;
         if (dname !== undefined) {
           if (!dname.includes('Recipe')) {

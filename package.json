@@ -22,6 +22,9 @@
     "preview": "vite preview",
     "test": "vitest"
   },
+  "engines": {
+    "node": ">=20.19.0"
+  },
   "eslintConfig": {
     "extends": [
       "vite",
